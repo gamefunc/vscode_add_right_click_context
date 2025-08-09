@@ -1,0 +1,2 @@
+# vscode_add_right_click_context
+往文件,文件夹,空白地方鼠标右键添加使用VSCODE打开
